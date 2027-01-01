@@ -2,6 +2,7 @@
   "name": "cra-template-typescript-redux-graphql",
   "version": "0.1.0",
   "scripts": {
+    "lint:css": "npm --prefix tools/stylelint run --silent lint",
     "format": "prettier --write ./template/src/**/*.{ts,tsx,css}",
     "lint": "eslint './template/src/**/*.{ts,tsx}'",
     "test": "jest",
