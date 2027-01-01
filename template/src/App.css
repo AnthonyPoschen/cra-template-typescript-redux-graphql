@@ -1,3 +1,5 @@
+@import "./theme.css";
+
 .App {
   text-align: center;
 }
@@ -23,7 +25,7 @@
 }
 
 .App-link {
-  color: rgb(112, 76, 182);
+  color: var(--palette-link);
 }
 
 @keyframes App-logo-float {
